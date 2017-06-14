@@ -1,5 +1,3 @@
-# MyDog
-
 ![MyDog logo](https://raw.githubusercontent.com/PowerShenli/MyDog/master/mydog-doc/src/main/resources/mydog.ico)
 
 MyDog - 开发者最忠实的朋友.
