@@ -1,4 +1,3 @@
+MyDog
 
-## mydog-web
-通过简单的操作，选定一系列插件后，一键生成项目
-![mydog-web 控制台](https://github.com/PowerShenli/MyDog/blob/master/mydog-doc/src/main/resources/mydog-web/mydog-web.png)
+总的来说，这个项目这是一个代码生成工具
